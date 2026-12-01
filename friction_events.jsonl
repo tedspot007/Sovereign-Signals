@@ -1,0 +1,3 @@
+{"event_type": "RULE_VETO", "tool_name": "mock_trade", "arguments": {"symbol": "AAPL", "amount": 5000}, "timestamp": "2026-11-30T23:09:52.337074", "details": "Call blocked by governance rule.", "severity": "HIGH"}
+{"event_type": "PARAMETER_FRICTION", "tool_name": "mock_trade", "arguments": {"symbol": "AAPL", "amount": 2000}, "timestamp": "2026-11-30T23:09:52.337074", "details": "Tool error: Amount too high", "severity": "MEDIUM"}
+{"event_type": "LOOP_DETECTION", "tool_name": "mock_trade", "arguments": {"symbol": "MSFT", "amount": 100}, "timestamp": "2026-11-30T23:09:52.337074", "details": "Agent is repeating the same tool call sequence.", "severity": "HIGH"}
