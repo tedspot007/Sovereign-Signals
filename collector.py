@@ -46,7 +46,7 @@ if __name__ == "__main__":
     raw_data = collector.fetch_market_data()
     final_signals = collector.run_sober_audit(raw_data)
 
-    with open('sovereign_signals/signals.json', 'w') as f:
+    with open('signals.json', 'w') as f:
         json.dump({
             "metadata": {
                 "provider": "Sovereign Intelligence Framework",

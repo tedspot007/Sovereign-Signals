@@ -2,7 +2,7 @@
     "metadata": {
         "provider": "Sovereign Intelligence Framework",
         "version": "1.0",
-        "last_updated": "2026-11-29T23:14:07.461328",
+        "last_updated": "2026-12-01T05:49:13.371396",
         "mandate": "Price $3-$15, Cap >= $500M, Price > SMA9"
     },
     "signals": [
@@ -11,21 +11,21 @@
             "price": 4.35,
             "signal_type": "Insider Buy",
             "audit_status": "APPROVED",
-            "timestamp": "2026-11-29T23:14:07.461328"
+            "timestamp": "2026-12-01T05:49:13.371396"
         },
         {
             "symbol": "PAGS",
             "price": 8.26,
             "signal_type": "Institutional Cluster",
             "audit_status": "APPROVED",
-            "timestamp": "2026-11-29T23:14:07.461328"
+            "timestamp": "2026-12-01T05:49:13.371396"
         },
         {
             "symbol": "SVRX",
             "price": 12.5,
             "signal_type": "Macro Divergence",
             "audit_status": "APPROVED",
-            "timestamp": "2026-11-29T23:14:07.461328"
+            "timestamp": "2026-12-01T05:49:13.371396"
         }
     ]
 }
